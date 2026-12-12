@@ -1,41 +1,16 @@
-<!--
-README şablonu. Köşeli parantezli alanları doldurun ve bu açıklamayı silin.
-README Türkçe yazılır (şartname md. 3: yarışmanın resmî dili Türkçedir).
+# DUP3: T3 Gemstone Challenge Edge AI
 
-Aşağıdaki başlıklar, şartnamenin repoda belirtilmesini istediği bilgileri kapsar: kurulum ve çalıştırma adımları,
-başarım metriği ve gerekçesi, veri setinin niteliği, hızlandırıcıda ve CPU'da çalışan kısımlar, kullanılan üçüncü
-taraf model, veri seti ve kütüphanelerin lisansları. Jüri Heyeti'nin aradığı bilgiyi her repoda aynı yerde
-bulabilmesi için başlıkları silmeyin.
-
-Repoda ad soyad gibi kişiyi tanımlayabilecek bilgi bulunmamalıdır (şartname md. 8).
-
-Bu klasörü takimlar/<takim-adi>/ olarak kopyalayın. Klasör yapısı:
-  README.md          bu dosya
-  LICENSE            referans repodaki lisans; lisans türünü değiştirmeyin
-  degerlendir.sh     modeli test-seti/ ile çalıştırıp sonuc.json yazan betik (olcum/README.md)
-  kurulum.sh         isteğe bağlı: requirements.txt ve apt.txt dışındaki kurulum adımları (ör. model derleme)
-  src/               kart üzerinde çalışan uygulama ve çıkarım kodu
-  model/             model dosyaları (repo dışında barındırılacaksa HuggingFace/Kaggle bağlantıları indir.txt'de)
-  training/          eğitim, ince ayar ve dönüştürme betikleri
-  test-seti/         Jüri Heyeti'nin modeli test etmesi için gereken test verisi
-  requirements.txt   Python bağımlılıkları, sürümleriyle
-  apt.txt            varsa sistem paketleri, sürümleriyle
-  docs/              düzenek fotoğrafları, şemalar
--->
-
-# [Proje adı]
-
-[Bir cümlelik özet.]
+T3 Gemstone O1 üzerinde, internet bağlantısı olmadan ve gerçek zamanlı çalışan bir Edge AI çözümü. Proje konusu ve model seçimi henüz kesinleşmemiştir; bu README seçim yapıldıkça doldurulacaktır.
 
 ## Problem ve kullanım senaryosu
 
-[Çözülen problem ve uygulamanın bulut ya da bilgisayar yerine kart üzerinde (uçta) çalışmasının gerekçesi.]
+Henüz belirlenmedi (proje fikri seçilecek).
 
 ## Donanım düzeneği
 
-[Kullanılan kamera, mikrofon ya da sensör, model adı, bağlantı şekli (MIPI CSI, USB, I2C, kart üstü sensör vb.).]
+Henüz belirlenmedi (sensör kararı bekleniyor).
 
-![Düzenek](docs/duzenek.jpg)
+Düzenek fotoğrafı eklenecek (`docs/` altına).
 
 ## Kurulum ve çalıştırma
 
@@ -45,58 +20,58 @@ Kurulum tamamlandıktan sonra uygulama internet bağlantısı olmadan çalışma
 
 ```bash
 # Kurulum (requirements.txt, apt.txt, varsa model dosyalarının indirilmesi ve kurulum.sh)
-[komutlar]
+pip install -r requirements.txt  # sanal ortam içinde; apt.txt ve model/indir.txt varsa onlar da kurulur (olcum/calistir.py kurulum aşaması)
 
 # Uygulamayı çalıştırma
-[komut]
+# Henüz belirlenmedi (uygulama yazılınca eklenecek)
 
 # test-seti/ ile değerlendirme (repo kök dizininden; degerlendir.sh'ı çalıştırır)
-sudo python3 olcum/calistir.py --takim [takim-adi]
+sudo python3 olcum/calistir.py --takim dup3
 ```
 
 ## Model
 
-- **Mimari:** [ör. YOLOX-nano-lite, giriş boyutu 416×416]
-- **Model biçimi:** [ör. ONNX, TFLite]
-- **Model dosyaları:** [`model/` altında ya da HuggingFace/Kaggle bağlantısı]
-- **Görev türü:** [ör. nesne tespiti]
-- **Başarım metriği ve gerekçesi:** [ör. mAP@0.5; bu metriğin problem için neden uygun olduğu]
-- **Eğitim verisi:** [kaynağı, boyutu, içeriği, etiketleme biçimi, lisansı; kendi topladığınız veriyse nasıl toplandığı. Veri setini paylaşmak zorunlu değildir.]
-- **Test verisi:** [`test-seti/` klasöründeki verinin kaynağı, boyutu, biçimi ([Test Seti Biçimleri](https://docs.t3gemstone.org/tr/competitions/t3-gemstone-challenge/edge-ai/test-set-formats)) ve eğitim verisinden nasıl ayrıldığı]
-- **Eğitim süreci:** [ortam, süre, önemli ayarlar; betikler `training/` altında. Model eğitilmediyse ya da yalnızca ince ayar yapıldıysa belirtin.]
-- **Hızlandırıcıya derleme:** [kullanılan araç ve adımlar]
-- **Hızlandırıcıda / CPU'da çalışan kısım:** [hızlandırıcıda çalışan katmanlar ve CPU'da kalan katmanlar]
-- **Hazır model kullanıldıysa:** [kaynağı ve lisansı]
+- **Mimari:** Henüz belirlenmedi
+- **Model biçimi:** Henüz belirlenmedi
+- **Model dosyaları:** Henüz belirlenmedi
+- **Görev türü:** Henüz belirlenmedi
+- **Başarım metriği ve gerekçesi:** Henüz belirlenmedi (metrik ve gerekçesi model seçimiyle birlikte yazılacak).
+- **Eğitim verisi:** Henüz belirlenmedi.
+- **Test verisi:** Henüz belirlenmedi.(https://docs.t3gemstone.org/tr/competitions/t3-gemstone-challenge/edge-ai/test-set-formats)) ve eğitim verisinden nasıl ayrıldığı]
+- **Eğitim süreci:** Henüz belirlenmedi.
+- **Hızlandırıcıya derleme:** Henüz belirlenmedi.
+- **Hızlandırıcıda / CPU'da çalışan kısım:** Henüz belirlenmedi.
+- **Hazır model kullanıldıysa:** Henüz belirlenmedi.
 
 ## Sonuçlar
 
-[`olcum/calistir.py` ile `test-seti/` üzerinde elde edilen sonuçlar (`sonuc.json`).]
+Henüz ölçüm yapılmadı. Sonuçlar `olcum/calistir.py` çıktısındaki `sonuc.json` değerleriyle doldurulacaktır; kartta ölçülmeden değer yazılmayacaktır.
 
 | | Değer |
 |---|---|
-| [Başarım metriği] | |
+| Başarım metriği | |
 | FPS | |
 | Gecikme ortalama / p95 (ms) | |
 
-[Varsa hızlandırıcılı ve yalnız CPU çalışmanın karşılaştırması: hız kazanımı, doğruluk farkı ve nedenleri.]
+Hızlandırıcılı ve yalnız CPU karşılaştırması ölçümden sonra eklenecek.
 
 ## Demo videosu
 
-[YouTube bağlantısı (liste dışı ya da herkese açık); aynı bağlantı başvuru formunda da paylaşılır. 30–90 saniye uzunluğunda, kesintisiz ve kurgusuz canlı çalışma çekimi olmalıdır. Kart, düzenek ve modelin gerçek bir ortamda gerçek zamanlı çalışması anlaşılır biçimde gösterilmeli; test verisi olarak sunulan içeriğin modelin başarımında avantaj yaratmadığı gösterilmelidir. Anlatım ya da altyazı eklenebilir.]
+Demo videosu henüz çekilmedi. YouTube bağlantısı (30–90 saniye, kesintisiz ve kurgusuz) çekim sonrası eklenecek ve başvuru formunda da paylaşılacaktır.
 
 ## Bu yarışmadaki katkı
 
-[Proje önceki bir çalışmadan (TEKNOFEST vb.) türetildiyse: önceki çalışma neydi ve bu yarışma süresinde ne yapıldı (O1'e taşıma, hızlandırıcıya uyarlama, yeni model vb.). Yeni bir projeyse "Proje bu yarışma için geliştirilmiştir." yazın.]
+Proje bu yarışma için geliştirilmektedir.
 
 ## Kullanılan yapay zekâ araçları
 
-[Geliştirmede kullanılan yapay zekâ asistanları ve ne için kullanıldıkları. Kullanılmadıysa "Kullanılmadı." yazın.]
+Claude (Anthropic): proje planlama, şartname uygunluk denetimi ve repo iskeletinin hazırlanmasında kullanıldı.
 
 ## Takım ve lisans
 
-- **Takım:** [takım adı]
-- **Takım Kaptanı:** [GitHub kullanıcı adı]
-- **Üyeler:** [GitHub kullanıcı adları]
-- **Danışman:** [var / yok; lise takımları için zorunludur]
+- **Takım:** dup3
+- **Takım Kaptanı:** h-kerimsahin
+- **Üyeler:** h-kerimsahin (diğer üyeler eklenecek)
+- **Danışman:** Henüz belirlenmedi (tüm üyeler lise öğrencisiyse zorunludur)
 - **Lisans:** Bu repodaki çalışmalar referans repodaki lisans koşullarına tabidir; [LICENSE](LICENSE) dosyasına bakın.
-- **Üçüncü taraf model, veri seti ve kütüphaneler:** [adı, kaynağı, lisansı]
+- **Üçüncü taraf model, veri seti ve kütüphaneler:** Henüz belirlenmedi; model, veri seti ve kütüphaneler seçildikçe adı, kaynağı ve lisansı burada listelenecek.
