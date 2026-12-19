@@ -88,7 +88,7 @@ Claude (Anthropic): model denemelerinin tasarımı ve analizi, kod yazımı, kar
 
 - **Takım:** dup3
 - **Takım Kaptanı:** h-kerimsahin
-- **Üyeler:** h-kerimsahin, ahsenur
+- **Üyeler:** h-kerimsahin, ahsenur, Setunya, CelineCansel
 - **Danışman:** Yok
 - **Lisans:** Bu repodaki çalışmalar referans repodaki lisans koşullarına tabidir; [LICENSE](LICENSE) dosyasına bakın.
 - **Üçüncü taraf model, veri seti ve kütüphaneler:**
