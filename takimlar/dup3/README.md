@@ -72,9 +72,9 @@ TIDL ile hız yaklaşık 2,9 kat artar; doğruluk aynı düzeydedir (TIDL'in 8 b
 
 ## Demo videosu
 
-YouTube (liste dışı): VIDEO_LINKI_BURAYA
+YouTube (liste dışı): https://youtu.be/9qJkTFHxNJ4
 
-Kesintisiz ekran kaydı; T3-GEM-O1 kartında (uzak oturum) `kart_video_demo.sh --uzun` çalıştırılır: üç normal ve üç arızalı klip kartta sınıflandırılır, TIDL (C7x) çalıştığı görünür, sonda 141 klipli jüri testi özeti (AUC, F1, fps, gecikme) gelir. Kullanılan klipler `test-seti/` içindedir ve eğitimde kullanılmamıştır; videoda kişisel bilgi yoktur.
+Kesintisiz ekran kaydı; T3-GEM-O1 kartında (uzak oturum) `kart_video_demo.sh` çalıştırılır: normal ve arızalı klipler kartta sınıflandırılır, TIDL (C7x) çalıştığı görünür, sonda 141 klipli jüri testi özeti (AUC, F1, fps, gecikme) gelir. Kullanılan klipler `test-seti/` içindedir ve eğitimde kullanılmamıştır.
 
 ## Bu yarışmadaki katkı
 
