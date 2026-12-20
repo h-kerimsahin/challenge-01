@@ -50,7 +50,7 @@ sudo python3 olcum/calistir.py --takim dup3
 
 ## Sonuçlar
 
-`olcum/calistir.py` ile T3-GEM-O1 kartında (o1-02, 19 Aralık 2026), `test-seti/` üzerinde, 141 klip:
+`olcum/calistir.py` ile T3-GEM-O1 kartında (o1-10, 20 Aralık 2026), `test-seti/` üzerinde, 141 klip:
 
 | | TIDL (C7x) açık | Yalnızca CPU |
 |---|---|---|
