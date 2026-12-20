@@ -4,7 +4,7 @@ Bir motorun ya da fanın sesinden "arızalı mı, normal mi" kararını, T3 Gems
 
 ## Problem ve kullanım senaryosu
 
-Fabrika ve atölyelerde motor, fan ve kompresör arızaları genellikle önce sesten fark edilir; sürekli dinleyen bir kişi ya da bulut bağlantısı gerekmeden, makinenin yanındaki küçük bir kartın sesi dinleyip "bu makine normal sesinden saptı" demesi istenir. Çıkarımın uçta (kartta) yapılması üç nedenle önemlidir: ses verisi makineden dışarı çıkmaz, ağ kesintisinden etkilenmez ve karar gecikmesi düşüktür (kartta 10 sn'lik klip ~120 ms'de işlenir).
+Fabrika ve atölyelerde motor, fan ve kompresör arızaları genellikle önce sesten fark edilir; sürekli dinleyen bir kişi ya da bulut bağlantısı gerekmeden, makinenin yanındaki küçük bir kartın sesi dinleyip "bu makine normal sesinden saptı" demesi istenir. Çıkarımın uçta (kartta) yapılması üç nedenle önemlidir: ses verisi makineden dışarı çıkmaz, ağ kesintisinden etkilenmez ve karar gecikmesi düşüktür (kartta 10 sn'lik klip ~123 ms'de işlenir).
 
 Ana dedektörler yalnızca **normal** çalışma sesiyle öğrenir (normalden sapma anomali sayılır). Buna ek olarak başka makinelerin **arızalı** kayıtlarıyla da eğitilmiş küçük bir gözetimli bileşen (arıza başlığı) skora katılır. Sistem dışarıya tek bir skor ve tek bir eşik verir.
 
@@ -56,12 +56,12 @@ sudo python3 olcum/calistir.py --takim dup3
 |---|---|---|
 | AUC | 0,9955 | 0,9949 |
 | F1 | 0,9911 | 0,9865 |
-| FPS | 8,3 | 2,9 |
-| Gecikme ortalama (ms) | 120,5 | 344 |
+| FPS | 8,13 | 2,9 |
+| Gecikme ortalama (ms) | 122,93 | 344 |
 
-Aynı kartta `degerlendir.sh` doğrudan çalıştırıldığında: AUC 0,9955, F1 0,9911, precision 0,9823, recall 1,0, 7,84 fps, ortalama 127,6 ms, p95 231,5 ms; 56 düğümün 56'sı TIDL'e aktarıldı. CPU sütunu, TIDL'siz (CPU'ya düşmüş) çalışmadan alındı.
+Aynı kartta `degerlendir.sh` doğrudan çalıştırıldığında: AUC 0,9955, F1 0,9911, precision 0,9823, recall 1,0, 8,13 fps, ortalama 122,93 ms, p95 215,56 ms; 56 düğümün 56'sı TIDL'e aktarıldı. CPU sütunu, TIDL'siz (CPU'ya düşmüş) çalışmadan alındı.
 
-TIDL ile hız yaklaşık 2,9 kat artar; doğruluk aynı düzeydedir (TIDL'in 8 bit hesabı gömmeleri çok az değiştirir). Kademeli karar ve YAMNet önbelleği gibi ek hız yöntemleri `docs/` altında anlatılmıştır.
+TIDL ile hız yaklaşık 2,8 kat artar; doğruluk aynı düzeydedir (TIDL'in 8 bit hesabı gömmeleri çok az değiştirir). Kademeli karar ve YAMNet önbelleği gibi ek hız yöntemleri `docs/` altında anlatılmıştır.
 
 **Sınırlar (dürüst not):**
 - Test seti küçüktür ve arıza tipleri iki veri setinden gelir; sonuçlar bu test setine aittir.
